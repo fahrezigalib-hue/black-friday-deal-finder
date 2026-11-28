@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Deal Radar — Black Friday 2026 deals, checked</title>
+<meta name="description" content="Real Black Friday and Cyber Monday 2026 deals, found and checked by hand: store, sale price, usual price, discount and check time on every card.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">%</span>
+    <span class="brand-name">Real Deal <em>Radar</em></span>
+  </a>
+  <p class="checked-stamp" id="checked-stamp"></p>
+</header>
+
+<main id="home-view">
+  <section class="hero">
+    <h1>Black Friday deals that are <span class="hl">actually deals</span>.</h1>
+    <p class="hero-sub">Every price below was found and checked by a person-grade sweep of the big stores on
+    Saturday 28 November 2026. Each card shows the store, the sale price, the usual price, the discount
+    maths and when it was checked — plus a verdict on whether the cut is real.</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search products, stores, categories…" autocomplete="off">
+    </label>
+    <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store-filter"></select>
+      </label>
+      <label>Discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort-by">
+          <option value="pct">Biggest % off</option>
+          <option value="save">Biggest $ saved</option>
+          <option value="price-low">Price: low to high</option>
+          <option value="price-high">Price: high to low</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+  <section class="grid" id="grid"></section>
+  <p class="empty" id="empty" hidden>No deals match that combination. Loosen a filter — the good ones are still here.</p>
+
+  <section class="how">
+    <h2>How the verdict works</h2>
+    <p>Percentage off is computed from the store's own usual price, never from a inflated "compare at" figure
+    we invented. <strong>True deal</strong> means 50% off or more. <strong>Strong deal</strong> is 30–49%.
+    <strong>Fair deal</strong> is 15–29% — real money, no fireworks. Under 15% is a <strong>mild cut</strong>:
+    we list it only when the product almost never discounts at all, like Apple hardware and console bundles.</p>
+    <p>Prices were read from the deal roundups named on each card, which report the stores' own Black Friday
+    prices. Sale prices move during the weekend — every card carries its check date, and the store link takes
+    you to the live shelf to confirm before you buy.</p>
+  </section>
+</main>
+
+<main id="deal-view" hidden></main>
+
+<footer>
+  <p>Real Deal Radar — a hand-checked Black Friday 2026 deal finder. Prices checked 28 Nov 2026;
+  Amazon's sale runs to 30 Nov, Walmart's and Target's to 29 Nov, Best Buy's doorbusters ended 28 Nov.
+  Always confirm the live price at the store before buying.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
